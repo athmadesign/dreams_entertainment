@@ -1,0 +1,458 @@
+{% extends "core/base.html" %}
+
+{% load static %}
+
+{% block title %}Services{% endblock %}
+
+{% block content %}
+<!-- Page Header Section Start -->
+    <div class="page-header bg-section parallaxie">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <!-- Page Header Box Start -->
+                    <div class="page-header-box">
+                        <h1 class="text-anime-style-3" data-cursor="-opaque">Our Events</h1>
+                        <nav class="wow fadeInUp">
+                            <ol class="breadcrumb">
+                                <li class="breadcrumb-item"><a href="{% url "home" %}">home</a></li>
+                                <li class="breadcrumb-item active" aria-current="page">/ our Events</li>
+                            </ol>
+                        </nav>
+                    </div>
+                    <!-- Page Header Box End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Page Header Section End -->
+
+    <!-- Page Blog Start -->
+    <div class="page-blog">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <!-- Feature Item Start -->
+                    <div class="feature-item wow fadeInUp">
+                        <!-- Feature image Start -->
+                        <div class="feature-image">
+                            <figure class="image-anime">
+                                <img src="{% static 'images/features-image-1.jpg' %}" alt="">
+                            </figure>
+                        </div>
+                        <!-- Feature image End -->
+
+                        <!-- Feature Item Body Start -->
+                        <div class="feature-item-body">
+                            <!-- Feature Item Content Start -->
+                            <div class="feature-item-content">
+                                <h3>ThunderLoop Coaster</h3>
+                                <p>The ultimate high-speed roller coaster with loops, drops & screams.</p>
+                            </div>
+                            <!-- Feature Item Content End -->
+
+                            <!-- Feature Item Button Start -->
+                            <div class="feature-item-btn">
+                                <a href="contact.html" class="readmore-btn">Read More</a>
+                            </div>
+                            <!-- Feature Item Button End -->
+                        </div> 
+                        <!-- Feature Item Body End -->                       
+                    </div>
+                    <!-- Feature Item End -->
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <!-- Feature Item Start -->
+                    <div class="feature-item wow fadeInUp" data-wow-delay="0.2s">
+                        <!-- Feature image Start -->
+                        <div class="feature-image">
+                            <figure class="image-anime">
+                                <img src="{% static 'images/features-image-2.jpg' %}" alt="">
+                            </figure>
+                        </div>
+                        <!-- Feature image End -->
+
+                        <!-- Feature Item Body Start -->
+                        <div class="feature-item-body">
+                            <!-- Feature Item Content Start -->
+                            <div class="feature-item-content">
+                                <h3>Wild Rapids Water Ride</h3>
+                                <p>Cool off and splash through fast-moving rapids in this family-favorite.</p>
+                            </div>
+                            <!-- Feature Item Content End -->
+
+                            <!-- Feature Item Button Start -->
+                            <div class="feature-item-btn">
+                                <a href="contact.html" class="readmore-btn">Read More</a>
+                            </div>
+                            <!-- Feature Item Button End -->
+                        </div> 
+                        <!-- Feature Item Body End -->                       
+                    </div>
+                    <!-- Feature Item End -->
+                </div>
+
+                
+
+            </div>
+        </div>
+    </div>
+    <!-- Page Blog End -->
+
+    <!-- Our Programs Section Start -->
+    <div class="our-programs bg-section dark-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5">
+                    <!-- Our Programs Content Start -->
+                    <div class="our-programs-content">
+                        <!-- Section Title Start -->
+                        <div class="section-title">
+                            <h3 class="wow fadeInUp">Live Shows & Entertainments</h3>
+                            <h2 class="text-anime-style-3" data-cursor="-opaque">Experience live shows full of energy, lights</h2>
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">Get ready to be amazed by a vibrant lineup of performances that light up every corner of the park! From dazzling dance numbers and musical acts to thrilling stunt shows.</p>
+                        </div>
+                        <!-- Section Title End -->
+
+                        <!-- Our Programs Button Start -->
+                        <div class="our-programs-btn wow fadeInUp" data-wow-delay="0.4s">
+                            <a href="contact.html" class="btn-default btn-highlighted">Explore More</a>
+                        </div>
+                        <!-- Our Programs Button End -->
+                    </div>
+                    <!-- Our Programs Content End -->
+                </div>
+
+                <div class="col-lg-7">
+                    <!-- Programs Items List Start -->
+                    <div class="programs-items-list">
+                        <!-- Programs Items Start -->
+                        <div class="programs-item wow fadeInUp">
+                            <div class="programs-item-image">
+                                <figure class="image-anime">
+                                    <img src="{% static 'images/programs-image-1.jpg' %}" alt="">
+                                </figure>
+                            </div>
+
+                            <div class="programs-item-content">
+                                <div class="programs-item-title">
+                                    <h3>Magic Nights Spectacular</h3>
+                                    <p>A dazzling light, fire, and magic show under the stars, perfect for the whole family.</p>
+                                </div>
+                                <div class="programs-item-content-list">
+                                    <ul>
+                                        <li><img src="{% static 'images/icon-ticket-accent.svg' %}" alt=""> Ticket Price: $375.00</li>
+                                        <li><img src="{% static 'images/icon-location-accent.svg' %}" alt=""> Duration: 15 Mins</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Programs Items End -->
+
+                        <!-- Programs Items Start -->
+                        <div class="programs-item wow fadeInUp" data-wow-delay="0.2s">
+                            <div class="programs-item-image">
+                                <figure class="image-anime">
+                                    <img src="{% static 'images/programs-image-2.jpg' %}" alt="">
+                                </figure>
+                            </div>
+
+                            <div class="programs-item-content">
+                                <div class="programs-item-title">
+                                    <h3>Circus of Wonders</h3>
+                                    <p>Acrobats, clowns, jugglers, and stunts that defy gravity in a colorful, action-packed show.</p>
+                                </div>
+                                <div class="programs-item-content-list">
+                                    <ul>
+                                        <li><img src="{% static 'images/icon-ticket-accent.svg' %}" alt=""> Ticket Price: $375.00</li>
+                                        <li><img src="{% static 'images/icon-location-accent.svg' %}" alt=""> Duration: 15 Mins</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Programs Items End -->
+
+                        <!-- Programs Items Start -->
+                        <div class="programs-item wow fadeInUp" data-wow-delay="0.4s">
+                            <div class="programs-item-image">
+                                <figure class="image-anime">
+                                    <img src="{% static 'images/programs-image-3.jpg' %}" alt="">
+                                </figure>
+                            </div>
+
+                            <div class="programs-item-content">
+                                <div class="programs-item-title">
+                                    <h3>Rhythm & Beats Parade</h3>
+                                    <p>A lively parade with dancers, drummers, and  floats - don't miss the confetti finale!</p>
+                                </div>
+                                <div class="programs-item-content-list">
+                                    <ul>
+                                        <li><img src="{% static 'images/icon-ticket-accent.svg' %}" alt=""> Ticket Price: $375.00</li>
+                                        <li><img src="{% static 'images/icon-location-accent.svg' %}" alt=""> Duration: 15 Mins</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Programs Items End -->
+                    </div>
+                    <!-- Programs Items List End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Our Programs Section End -->
+
+    <!-- Our Moments Section Start -->
+    <div class="our-moments">
+        <div class="container">
+            <div class="row section-row align-items-center">
+                <div class="col-lg-6">
+                    <!-- Section Title Start -->
+                    <div class="section-title">
+                        <h3 class="wow fadeInUp">Moments That Last Forever</h3>
+                        <h2 class="text-anime-style-3" data-cursor="-opaque">Explore the best moments from our rides, festivals & shows</h2>
+                    </div>
+                    <!-- Section Title End -->
+                </div>
+
+                <div class="col-lg-6">
+                    <!-- Section Title Content Start -->
+                    <div class="section-title-content wow fadeInUp" data-wow-delay="0.2s">
+                        <p>Step into a world of wonder where every ride brings joy and every corner is packed with adventure, From gentle rides for little ones to awe-inspiring attractions</p>
+                    </div>
+                    <!-- Section Title Content End -->
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-12">
+                    <!-- Moments Image List Start -->
+                    <div class="moments-image-list">
+                        <!-- Moments Image Box Start -->
+                        <div class="our-moments-box-1">
+                            <div class="moments-image-box">
+                                <div class="moments-image img-1">
+                                    <figure class="image-anime reveal">
+                                        <img src="{% static 'images/moments-image-1.jpg' %}" alt="">
+                                    </figure>
+                                </div>
+
+                                <div class="moments-image img-2">
+                                    <figure class="image-anime reveal">
+                                        <img src="{% static 'images/moments-image-2.jpg' %}" alt="">
+                                    </figure>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Moments Image Box End -->
+
+                        <!-- Moments Image Box Start -->
+                        <div class="our-moments-box-2">
+                            <div class="moments-image img-3">
+                                <figure class="image-anime reveal">
+                                    <img src="{% static 'images/moments-image-3.jpg' %}" alt="">
+                                </figure>
+                            </div>
+                            <div class="moments-image-box">
+                                <div class="moments-image img-4">
+                                    <figure class="image-anime reveal">
+                                        <img src="{% static 'images/moments-image-4.jpg' %}" alt="">
+                                    </figure>
+
+                                    <figure class="image-anime reveal">
+                                        <img src="{% static 'images/moments-image-5.jpg' %}" alt="">
+                                    </figure>
+                                </div>
+
+                                <div class="moments-image img-5">
+                                    <figure class="image-anime reveal">
+                                        <img src="{% static 'images/moments-image-6.jpg' %}" alt="">
+                                    </figure>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Moments Image Box End -->
+
+                        <!-- Moments Image Box Start -->
+                        <div class="our-moments-box-1">
+                            <div class="moments-image-box">
+                                <div class="moments-image img-2">
+                                    <figure class="image-anime reveal">
+                                        <img src="{% static 'images/moments-image-2.jpg' %}" alt="">
+                                    </figure>
+                                </div>
+
+                                <div class="moments-image img-1">
+                                    <figure class="image-anime reveal">
+                                        <img src="{% static 'images/moments-image-1.jpg' %}" alt="">
+                                    </figure>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Moments Image Box End -->
+                    </div>
+                    <!-- Moments Image List End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Our Moments Section End -->
+
+    
+
+    <!-- Our Testimonial Section Start -->
+    <div class="our-testimonial">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5">
+                    <!-- Our Testimonial Content Start -->
+                    <div class="our-testimonial-content">
+                        <!-- Section Title Start -->
+                        <div class="section-title section-title-center">
+                            <h3 class="wow fadeInUp">Our Testimonials</h3>
+                            <h2 class="text-anime-style-3" data-cursor="-opaque">Real experiences from theme park and festival</h2>
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">Fun never goes out of season. Our park is home to spectacular festivals, world-class entertainment, and experiences.</p>
+                        </div>
+                        <!-- Section Title End -->
+
+                        <!-- Our Testimonial Button Start -->
+                        <div class="our-testimonial-btn wow fadeInUp" data-wow-delay="0.4s">
+                            <a href="testimonial.html" class="btn-default">View All Reviews</a>
+                        </div>
+                        <!-- Our Testimonial Button End -->
+                    </div> 
+                    <!-- Our Testimonial Content End -->                   
+                </div>
+
+                <div class="col-lg-7">
+                    <!-- Testimonial Item Box Start -->
+                    <div class="testimonial-item-box">
+                        <!-- Testimonials Item Start -->
+                        <div class="testimonial-item wow fadeInUp">
+                            <div class="testimonial-item-image">
+                                <figure class="image-anime">
+                                    <img src="{% static 'images/author-1.jpg' %}" alt="">
+                                </figure>
+                            </div>                                                            
+                            <div class="testimonial-item-content">
+                                <div class="testimonial-header">
+                                    <h3>Lorem Ipsum Dollar Sit</h3>
+                                    <p>“I attended the Rio Carnival last February and it was a life-changing experience. The music, the energy, the people - everything was electric.”</p>
+                                </div>                                
+                                <div class="testimonial-item-body">
+                                    <div class="testimonial-author-content">
+                                        <div class="testimonial-quote">
+                                            <img src="{% static 'images/testimonial-quote.svg' %}" alt="">
+                                        </div>                                
+                                        <div class="author-content">
+                                            <p>Parturient Lorem</p>
+                                            <h3>Darrell Steward</h3>
+                                        </div>
+                                    </div>                                      
+                                    <div class="testimonials-rating-box">
+                                        <div class="testimonials-company-logo">
+                                            <img src="{% static 'images/testimonials-company-logo.svg' %}" alt="">
+                                        </div>
+                                        <div class="testimonials-rating">
+                                            <p>5.0 Excellent</p>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div> 
+                            </div>                                                      
+                        </div>
+                        <!-- Testimonials Item End -->
+
+                        <!-- Testimonials Item Start -->
+                        <div class="testimonial-item wow fadeInUp" data-wow-delay="0.2s"> 
+                            <div class="testimonial-item-image">
+                                <figure class="image-anime">
+                                    <img src="{% static 'images/author-2.jpg' %}" alt="">
+                                </figure>
+                            </div>                                                            
+                            <div class="testimonial-item-content">
+                                <div class="testimonial-header">
+                                    <h3>Lorem Ipsum Dollar Sit</h3>
+                                    <p>“ I attended the Rio Carnival last February and it was a life-changing experience. The music, the energy, the people - everything was electric.”</p>
+                                </div>                                
+                                <div class="testimonial-item-body">
+                                    <div class="testimonial-author-content">
+                                        <div class="testimonial-quote">
+                                            <img src="{% static 'images/testimonial-quote.svg' %}" alt="">
+                                        </div>                                
+                                        <div class="author-content">
+                                            <p>Parturient Lorem</p>
+                                            <h3>Darrell Steward</h3>
+                                        </div>
+                                    </div>                                      
+                                    <div class="testimonials-rating-box">
+                                        <div class="testimonials-company-logo">
+                                            <img src="{% static 'images/testimonials-company-logo.svg' %}" alt="">
+                                        </div>
+                                        <div class="testimonials-rating">
+                                            <p>5.0 Excellent</p>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div> 
+                            </div>                                                      
+                        </div>
+                        <!-- Testimonials Item End -->
+
+                        <!-- Testimonials Item Start -->
+                        <div class="testimonial-item wow fadeInUp" data-wow-delay="0.4s"> 
+                            <div class="testimonial-item-image">
+                                <figure class="image-anime">
+                                    <img src="{% static 'images/author-3.jpg' %}" alt="">
+                                </figure>
+                            </div>                                                            
+                            <div class="testimonial-item-content">
+                                <div class="testimonial-header">
+                                    <h3>Lorem Ipsum Dollar Sit</h3>
+                                    <p>“ I attended the Rio Carnival last February and it was a life-changing experience. The music, the energy, the people - everything was electric.”</p>
+                                </div>                                
+                                <div class="testimonial-item-body">
+                                    <div class="testimonial-author-content">
+                                        <div class="testimonial-quote">
+                                            <img src="{% static 'images/testimonial-quote.svg' %}" alt="">
+                                        </div>                                
+                                        <div class="author-content">
+                                            <p>Parturient Lorem</p>
+                                            <h3>Darrell Steward</h3>
+                                        </div>
+                                    </div>                                      
+                                    <div class="testimonials-rating-box">
+                                        <div class="testimonials-company-logo">
+                                            <img src="{% static 'images/testimonials-company-logo.svg' %}" alt="">
+                                        </div>
+                                        <div class="testimonials-rating">
+                                            <p>5.0 Excellent</p>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div> 
+                            </div>                                                      
+                        </div>
+                        <!-- Testimonials Item End -->
+                    </div>
+                    <!-- Testimonial Item Box End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Our Testimonial Section End -->
+
+{% endblock %}
